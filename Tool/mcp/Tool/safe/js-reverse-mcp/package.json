@@ -93,7 +93,7 @@
     "yargs": "18.0.0"
   },
   "optionalDependencies": {
-    "cloakbrowser": "^0.3.28"
+    "cloakbrowser": "^0.8.0"
   },
   "engines": {
     "node": "^20.19.0 || ^22.12.0 || >=23"
